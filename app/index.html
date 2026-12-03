@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grumpy Scampi herunterladen – App Store und Google Play</title>
+<meta name="description" content="Grumpy Scampi kostenlos laden: Dieser Link öffnet automatisch den App Store (iPhone, iPad) oder Google Play (Android).">
+<meta name="robots" content="noindex, follow">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+<link rel="stylesheet" href="/css/style.css">
+<meta property="og:title" content="Grumpy Scampi – kostenlos für iPhone und Android">
+<meta property="og:description" content="Ein Link für alle: öffnet automatisch den App Store oder Google Play.">
+<meta property="og:image" content="https://grinity.eu/img/og.png">
+<meta property="og:url" content="https://grinity.eu/app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://grinity.eu/app/">
+<script>
+// Einziger Link für Social Media (Nutzer 2026-12-03): leitet je nach Betriebssystem in den passenden Store.
+// Kein Tracking, keine Cookies; ohne JavaScript oder am PC bleiben einfach beide Knöpfe sichtbar.
+(function () {
+  var ua = navigator.userAgent || "";
+  var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var de = /^de/i.test(navigator.language || "");
+  if (ios) location.replace("https://apps.apple.com/app/id6826781517");
+  else if (/Android/i.test(ua)) location.replace("https://play.google.com/store/apps/details?id=com.grinity.grumpyscampi&hl=" + (de ? "de" : "en"));
+})();
+</script>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="/" aria-label="Grinity"><img src="/img/grinity-g.png" alt="Grinity" width="40" height="46"></a>
+</div></header>
+<main><div class="wrap">
+<section class="hero">
+<h1>Grumpy Scampi</h1>
+<p><img src="/img/scampi.webp" width="160" height="160" alt="" style="height:auto"></p>
+<p>Kostenlos für iPhone, iPad und Android. / Free for iPhone, iPad and Android.</p>
+<div class="btns hero-btns"><a class="btn store" href="https://apps.apple.com/app/id6826781517" rel="noopener"><svg class="si" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.8-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.6-1-2.6-4.1zM13.9 5c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg><span><small>Laden im</small>App Store</span></a><a class="btn store" href="https://play.google.com/store/apps/details?id=com.grinity.grumpyscampi" rel="noopener"><svg class="si" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#34a853" d="M3.6 1.8 13.4 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#fbbc04" d="m17 8.4-3.6 3.6L17 15.6l4.1-2.3c1.2-.7 1.2-1.9 0-2.6z"/><path fill="#4285f4" d="M3.6 22.2 13.4 12l3.6 3.6-11.6 6.6c-.7.4-1.3.4-1.8 0z"/><path fill="#ea4335" d="M3.6 1.8c.5-.4 1.1-.4 1.8 0L17 8.4 13.4 12z"/></svg><span><small>Jetzt bei</small>Google Play</span></a></div>
+<p><a href="/">grinity.eu</a> · <a href="/en/">English</a></p>
+</section>
+</div></main>
+<footer><div class="wrap">
+<a href="/impressum/">Impressum</a>
+<a href="/datenschutz/">Datenschutz</a>
+<span>&copy; 2026 Grinity e.U.</span>
+</div></footer>
+</body>
+</html>
