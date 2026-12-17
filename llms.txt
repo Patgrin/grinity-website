@@ -1,6 +1,6 @@
-# Grinity – Grumpy Scampi
+# Grinity – games and apps
 
-> Grinity (Grinity e.U.) is an independent game studio from Austria that develops mobile games for iOS and Android. Its first game, Grumpy Scampi, is a free platformer / endless-climber jumping game for iPhone, iPad and Android with currently five underwater worlds, 50 levels, an endless mode and five minigames (Season 1 adds a sixth world and a sixth minigame on 1 December 2026). No ads, playable offline, available in English and German. Release date: 24 November 2026.
+> Grinity (Grinity e.U.) is an independent studio from Austria that makes games and apps. Grumpy Scampi is a free platformer / endless-climber jumping game for iPhone, iPad and Android with six underwater worlds, 60 levels, an endless mode and six minigames (no ads, playable offline, English and German, released 24 November 2026). Blitzchecker is a German-language learning and reward web app for families: https://blitzchecker.com/
 
 ## Grumpy Scampi – key facts
 
@@ -9,18 +9,27 @@
 - App Store: https://apps.apple.com/app/id6826781517
 - Google Play: https://play.google.com/store/apps/details?id=com.grinity.grumpyscampi
 - Price: free to play, optional in-app purchases (pearls, starter pack, season pass), no advertising
-- Content: 5 worlds (Seabed, Deep Sea, Frozen Sea, Shipwreck, Volcano) with 50 levels and endless mode; the 6th world, Christmas Reef (10 more levels), opens with Season 1 on 1 December 2026
-- Minigames ("Playground"): Long Throw, Clam Grab, Octo Bowling, Whack-a-Crab, Jelly Trampoline; Snowball Darts joins on 1 December 2026
+- Content: 6 worlds (Seabed, Deep Sea, Frozen Sea, Shipwreck, Volcano, Christmas Reef) with 60 levels and endless mode
+- Minigames ("Playground"): Long Throw, Clam Grab, Octo Bowling, Whack-a-Crab, Jelly Trampoline, Snowball Darts
 - Gameplay: an octopus launches the grumpy crustacean Scampi; the player steers with two arrow buttons (or tilt), bounces off friendly sea creatures, stomps enemies and collects coins and pearls. Each world adds its own mechanic (darkness, slippery ice, cannonballs, bubble vents, blinking platforms).
-- Features: wardrobe with skins and accessories, play as Scampi or Scampina, achievements and titles, daily and weekly tasks, season pass (Season 1 with Christmas theme starts on 1 December 2026), optional online leaderboard with friends (nickname only, no account)
+- Features: wardrobe with skins and accessories, play as Scampi or Scampina, achievements and titles, daily and weekly tasks, season pass (Season 1 with Christmas theme, running since 1 December 2026), optional online leaderboard with friends (nickname only, no account)
 - Offline: fully playable without internet; no account required, progress is stored on the device
 - Languages: English, German
 - Developer and publisher: Grinity e.U., Austria – contact@grinity.eu
 
+## Blitzchecker – key facts
+
+- What: learning and reward app for families (German only); children time their study sessions, parents approve, points are redeemed for rewards the family agrees on
+- Platforms: web app for iPhone, iPad, Android and PC, no app store needed
+- Price: free version without ads; optional Blitzchecker Plus subscription
+- Website: https://blitzchecker.com/ (details: https://blitzchecker.com/llms.txt)
+
 ## Pages
 
-- [Grumpy Scampi (English)](https://grinity.eu/en/): game overview, worlds, minigames, FAQ
-- [Grumpy Scampi (Deutsch)](https://grinity.eu/): Spielübersicht, Welten, Minispiele, FAQ
+- [Grinity (English)](https://grinity.eu/en/): studio homepage with both products
+- [Grinity (Deutsch)](https://grinity.eu/): Studio-Startseite mit beiden Produkten
+- [Grumpy Scampi (English)](https://grinity.eu/en/grumpy-scampi/): game overview, worlds, minigames, FAQ
+- [Grumpy Scampi (Deutsch)](https://grinity.eu/grumpy-scampi/): Spielübersicht, Welten, Minispiele, FAQ
 - [Support (English)](https://grinity.eu/en/support/): help, purchases, refunds, settings
 - [Press kit (English)](https://grinity.eu/en/press/): fact sheet, descriptions, logos, key art, screenshots (ZIP download)
 - [Creator Program (English)](https://grinity.eu/en/creator/): creator codes, terms for streamers and content creators
